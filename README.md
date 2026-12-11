@@ -76,10 +76,10 @@ Identidades e acessos no Active Directory, suporte a ambientes Windows, automaç
 
 ## Formação
 
-- Bacharelado em **Ciência da Computação**: Faculdade das Américas (FAM), 2026
+- Bacharelado em **Ciência da Computação**: Centro Universitário FAM, 2026 (iniciado na Impacta Tecnologia, 2021–2024)
 - Pós-graduação em **Governança de TI**: Universidade Anhembi Morumbi (em andamento)
-- Cisco CyberOps · Veeam Availability Suite · Automação com PowerShell e Python
-- Inglês intermediário-avançado: Cultura Inglesa
+- Cisco CyberOps Associate · Veeam Availability Suite v11 · cursos de PowerShell e Python
+- Inglês intermediário, com leitura técnica fluente (Duolingo Score 67)
 
 ---
 
