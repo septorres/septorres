@@ -1,58 +1,93 @@
 # Fernando Torres
 
-**Analista de Suporte de Sistemas | Infraestrutura, automação e desenvolvimento**
+**Analista de Sistemas, Infraestrutura & Automação** · São Paulo, Brasil
 
-Sou formado em Ciência da Computação e trabalho com TI desde 2022. Comecei na área de infraestrutura do Metrô de São Paulo e, atualmente, atuo na SEVEN com suporte a sistemas, ambientes corporativos, automações e desenvolvimento de soluções internas.
+> *Entender o problema e desenvolver a solução.*
 
-No meu dia a dia, administro Microsoft 365, Entra ID, Active Directory e Google Workspace, acompanho demandas de usuários e infraestrutura e desenvolvo ferramentas para simplificar processos das equipes. Gosto de entender o problema, conversar com quem usa a solução e acompanhar os ajustes até que ela funcione na prática.
+Profissional de TI com perfil híbrido: cuido da sustentação de ambientes corporativos (Microsoft 365, Entra ID, Active Directory, Google Workspace, Windows Server e redes) e desenvolvo automações e aplicações web internas (PowerShell, Python, TypeScript, Node.js, React e PostgreSQL). Sou o profissional de TI de uma empresa de eventos de negócios e trabalho na ponte entre infraestrutura, segurança de acessos e necessidades das áreas.
+
+Bacharel em Ciência da Computação, pós-graduando em Governança de TI. Hoje estudo **IA aplicada a processos** e me preparo para certificações **Azure**.
+
+🌐 **[ftorres.pages.dev](https://ftorres.pages.dev/)** · 💼 [LinkedIn](https://www.linkedin.com/in/fernandodetorres) · ✉️ [septorres@gmail.com](mailto:septorres@gmail.com)
+
+---
+
+## Destaques
+
+| Operação em escala | Engenharia full-stack | Engenharia de dados |
+|---|---|---|
+| **420 expositores e 58 mil visitantes**: sustentação tecnológica da FIPAN (edições 2024, 2025 e 2026) | **Plataforma interna** de contratos, parcelas e cálculo quinzenal de comissões | **+220 mil registros** saneados, deduplicados e cruzados para inteligência comercial |
+
+## Principais entregas
+
+**SEVEN Commission OPS: aplicação web full-stack interna**
+*TypeScript · Node.js · Express · React/Vite · PostgreSQL · Drizzle ORM · monorepo (pnpm workspaces)*
+Substitui controles manuais na gestão de contratos de expositores, parcelas, pagamentos, pendências e fechamento quinzenal de comissões por vendedor. API REST com especificação OpenAPI, validação com Zod, cliente gerado via Orval e React Query. Testes unitários e de integração via HTTP/PostgreSQL. O cálculo de comissões usa os valores efetivamente liquidados, e a arquitetura está preparada para integração com o ERP OMIE. *(repositório privado: código corporativo)*
+
+**Pipeline de dados, segmentação e inteligência comercial**
+*Python · Excel / Google Sheets*
+Tratamento, deduplicação, cruzamento e validação automatizada de **mais de 220 mil registros** de várias fontes, com regras de segmentação por visitantes, empresas, cargos e setores e foco na integridade do vínculo empresa-contato. Uma versão simplificada, com dados fictícios, está em [data-cleaning-segmentation-python](https://github.com/septorres/data-cleaning-segmentation-python).
+
+**Reestruturação da rede corporativa**
+*Infraestrutura*
+Reestruturação da rede do escritório depois de uma falha crítica de equipamento: cabeamento revisado, switches e access points novos, firewall e redes separadas para equipe, dispositivos móveis e visitantes. Comecei remotamente, durante a operação de uma feira de negócios, e concluí presencialmente.
+
+**FIPAN: Relação de Expositores 2027 (catálogo interativo)**
+*JavaScript · HTML5/CSS3 · WordPress*
+O catálogo oficial de expositores virou uma única página responsiva e bilíngue (PT/EN), sem manutenção duplicada entre desktop e mobile. Tem busca, filtros por inicial, localização e setor, ordenação instantânea e padronização visual dos dados. **[Ver página pública →](https://fipan.com.br/pt_br/relacao-de-expositores/)**
+
+**Portfólio pessoal: [ftorres.pages.dev](https://ftorres.pages.dev/)**
+*Python · React · TypeScript · Tailwind CSS · Cloudflare Pages*
+Site estático construído do zero, com pipeline próprio:
+- **gerador em Python** que monta as páginas, o catálogo de projetos e as publicações a partir de arquivos **Markdown**;
+- **interações em React + TypeScript**, com tema em **Tailwind CSS**;
+- **cenas animadas em CSS** que ilustram cada projeto e respeitam a preferência de "reduzir movimento";
+- **formulário de contato** via **Web3Forms**, sem backend próprio;
+- **metadados Open Graph** e script Python que gera a imagem de compartilhamento;
+- **deploy no Cloudflare Pages**, com mudanças revisadas por pull request.
+
+Desenvolvido com apoio de assistentes de IA: eu defino o problema, a estrutura e o conteúdo, e reviso cada alteração antes de publicar. *(repositório privado)*
 
 ## Projetos públicos
 
-- **[Limpeza e segmentação de dados — Python](https://github.com/septorres/data-cleaning-segmentation-python)** — Padronização de cadastros, validação de e-mails, deduplicação e segmentação. Exemplo com dados fictícios e testes.
-- **[Relatórios de Active Directory — PowerShell](https://github.com/septorres/active-directory-reporting-powershell)** — Consultas de usuários e grupos, com exportação CSV. Baseado em atividades de 2023 e adaptado para portfólio em 2026, sem dados corporativos.
-- **[Previsão de séries temporais — Machine Learning](https://github.com/septorres/time-series-forecasting-ml)** — Comparação entre Random Forest e MLP com dados sintéticos. Reconstrução em 2026 de um exercício acadêmico de 2023.
+| Projeto | O que demonstra | Stack |
+|---|---|---|
+| [**Limpeza e segmentação de dados**](https://github.com/septorres/data-cleaning-segmentation-python) | Padronização, validação e deduplicação de bases de contatos, com testes | Python · pandas · pytest |
+| [**Relatórios de Active Directory**](https://github.com/septorres/active-directory-reporting-powershell) | Auditoria somente leitura de usuários e grupos, com export CSV | PowerShell · AD |
+| [**Previsão de séries temporais**](https://github.com/septorres/time-series-forecasting-ml) | Random Forest vs. MLP com validação temporal correta | Python · scikit-learn |
 
-## Experiência e entregas profissionais
+## Experiência
 
-### SEVEN BR / Auction Comercial Promotora — Analista de Suporte de Sistemas
-*Março de 2024 – atual*
+**SEVEN BR / Auction Comercial Promotora** · Analista de Suporte de Sistemas · *mar/2024 – atual*
+- **Infraestrutura, identidade e continuidade:** Microsoft 365, Entra ID, Active Directory, Google Workspace, permissões, Wi-Fi corporativo, acesso remoto (RDP) e backup (Veeam), com diagnóstico de incidentes e documentação de procedimentos.
+- **Automação operacional:** scripts e ferramentas em PowerShell e Python para padronizar rotinas e automatizar tratamento e validação de dados.
+- **Sistemas de negócio:** Ploomes, Salesforce e OMIE, com regras de cadastro, qualidade de dados e requisitos de integração via API.
+- **Ativos digitais:** portais da SEVEN/FIPAN em WordPress/Elementor, HTML, CSS e JavaScript, com métricas no Google Analytics 4.
 
-- Administração de ambientes Microsoft 365, Entra ID/Active Directory e Google Workspace, com suporte a acessos, permissões, usuários, equipamentos e serviços corporativos.
-- Automação de rotinas e tratamento de bases de dados para apoiar áreas administrativas, comerciais e operações de eventos.
-- Manutenção e evolução de sites em WordPress/Elementor, HTML, CSS e JavaScript, além de suporte a plataformas como Ploomes, Salesforce e OMIE.
-- Desenvolvimento de soluções internas em colaboração com as áreas de negócio.
+**Metrô de São Paulo** · Estagiário de Infraestrutura de TI · *jul/2022 – mar/2024*
+Identidades e acessos no Active Directory, suporte a ambientes Windows, automações em PowerShell, gestão de mudanças (GMUD), documentação técnica e controles de governança de TI.
 
-**[Relação de Expositores — FIPAN 2027 (ver página pública)](https://fipan.com.br/pt_br/relacao-de-expositores/)**
+## Tecnologias
 
-Reestruturei a apresentação dos expositores em uma página responsiva, com busca, filtros por inicial, localização e setor. Também trabalhei na organização dos dados e nas melhorias de navegação em dispositivos móveis. O código-fonte corporativo não é público; o link mostra a página disponível no site oficial.
+- **Infraestrutura e identidade:** Microsoft 365 · Entra ID · Active Directory · Google Workspace · Windows Server · Redes · RDP · Veeam · GMUD
+- **Automação e desenvolvimento:** PowerShell · Python · TypeScript · JavaScript · Node.js · Express · React · Vite · Git/GitHub · pnpm workspaces
+- **APIs, dados e qualidade:** PostgreSQL · Drizzle ORM · APIs REST · OpenAPI · Zod · Orval · React Query · testes unitários e de integração
+- **Sistemas e digital:** Ploomes · Salesforce · OMIE · WordPress/Elementor · GA4 · Excel/Google Sheets
 
-**SEVEN Commission OPS — sistema interno de contratos e comissões**
+## Formação
 
-Trabalho no desenvolvimento de uma aplicação para acompanhar contratos, parcelas, repasses e comissões. O projeto utiliza TypeScript, React, Node.js, Express e PostgreSQL, com API REST e regras de acesso. Por ser uma aplicação corporativa, o repositório permanece privado.
+- Bacharelado em **Ciência da Computação**: Faculdade das Américas (FAM), 2026
+- Pós-graduação em **Governança de TI**: Universidade Anhembi Morumbi (em andamento)
+- Cisco CyberOps · Veeam Availability Suite · Automação com PowerShell e Python
+- Inglês intermediário-avançado: Cultura Inglesa
 
-### Companhia do Metropolitano de São Paulo — Estagiário de Infraestrutura de TI
-*Julho de 2022 – março de 2024*
+---
 
-Atuei com suporte a ambientes Windows, Active Directory e automações em PowerShell, além de documentação técnica, requisições de infraestrutura e rotinas de gestão de mudanças.
+<details>
+<summary><b>🇺🇸 English summary</b></summary>
 
-## Tecnologias e ferramentas
+Systems, Infrastructure & Automation Analyst based in São Paulo, Brazil. I'm the IT professional at a business-events company (420 exhibitors and 58k visitors per edition), where I handle identity and access (Microsoft 365, Entra ID, Active Directory, Google Workspace), the corporate network and internal systems I build from business requirements, such as a full-stack commission-management app (TypeScript, Node.js, React, PostgreSQL). BSc in Computer Science, currently studying applied AI and Azure. Portfolio: [ftorres.pages.dev](https://ftorres.pages.dev/).
 
-- **Infraestrutura e identidade:** Microsoft 365, Entra ID, Active Directory, Windows Server, Google Workspace, redes e Veeam
-- **Automação e dados:** PowerShell, Python, pandas, SQL e PostgreSQL
-- **Desenvolvimento:** HTML, CSS, JavaScript, TypeScript, React, Vite, Node.js, Express e APIs REST
-- **Plataformas e trabalho:** WordPress, Elementor, Ploomes, Salesforce, OMIE, Git e GitHub
-- **Conhecimentos adicionais:** Java, C#, testes, documentação técnica e governança de TI
+</details>
 
-## Formação e desenvolvimento
-
-- **Bacharelado em Ciência da Computação** — Faculdade das Américas (FAM), concluído em 2026
-- **Pós-graduação em Governança de TI** — Universidade Anhembi Morumbi, em andamento
-- **Cursos e formação complementar:** Cisco CyberOps, Veeam Availability Suite, PowerShell (Udemy) e Python (Geek University)
-- **Inglês:** intermediário-avançado, com leitura técnica
-
-## Contato
-
-- [LinkedIn](https://www.linkedin.com/in/fernandodetorres)
-- [E-mail](mailto:septorres@gmail.com)
-
-*Os projetos corporativos apresentados aqui respeitam a confidencialidade de código e dados internos.*
+<sub>Os projetos corporativos citados aqui respeitam a confidencialidade de código e dados internos.</sub>
